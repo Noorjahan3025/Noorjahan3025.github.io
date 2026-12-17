@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noorjahan Siddiqui</title>
+<meta name="claude:search" content="Personal academic portfolio website of a statistician working on climate extremes and spatial statistics in the western Himalaya. Visitors read research summaries with figures, a publication list, experience, skills and contact links. It opens with an illustrated mountain elevation profile of the study sites. Also called a researcher homepage or academic personal site.">
+<meta name="description" content="Noorjahan Siddiqui: statistician working on climate extremes, spatial statistics and forecasting in the western Himalaya.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,650&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1a20);--ink:light-dark(#13232e,#e6edf0);--mute:light-dark(#4b5b64,#a3b3ba);--line:light-dark(#dde4e8,#25363e);--soft:light-dark(#f2f6f8,#14242c);--deep:light-dark(#17323f,#0a1419);--jk:light-dark(#0072b2,#5cb2e8);--lad:light-dark(#d55e00,#ff8f45);--sky1:light-dark(#d6e8f2,#0a1720);--sky2:light-dark(#f8fbfd,#13252e);--ridge1:light-dark(#bcd2de,#1b3240);--ridge2:light-dark(#8eb0c3,#223f4d);--ridge3a:light-dark(#2d4f5f,#2a4757);--ridge3b:light-dark(#17323f,#0c171d);--edge:light-dark(#ffffff,#6f93a3);--snow:light-dark(#ffffff,#c7d6dd);--pinring:light-dark(#ffffff,#0e1a20)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:650;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:10px}
+a{color:var(--jk)}img{max-width:100%;display:block}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.lead{color:var(--mute);max-width:68ch;margin:0 0 28px}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:8px;font-weight:600;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink)}
+.btn.solid{background:var(--ink);color:var(--bg)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--lad);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);max-width:none}
+nav b{flex:none;font-family:"Source Serif 4",Georgia,serif;font-size:19px;white-space:nowrap}
+nav .scroll{display:flex;gap:4px;margin-left:auto}
+nav .scroll a{color:var(--ink);text-decoration:none;font-size:15px;padding:10px 12px;border-radius:6px}
+nav .scroll a:hover{background:var(--soft)}
+</style>
+<nav><div class="wrap"><b>Noorjahan Siddiqui</b><div class="scroll"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{padding-bottom:0;background:linear-gradient(var(--bg),var(--sky1))}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.hero h1{font-size:clamp(40px,6vw,64px);margin-bottom:12px}
+.hero .role{font-size:clamp(18px,2vw,22px);font-weight:500;margin:0 0 14px}
+.hero .bio{margin:0;color:var(--mute);max-width:60ch}
+.hero .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.links{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:16px;font-size:15px}
+.links a{color:var(--ink);text-underline-offset:3px}
+.side{display:grid;gap:22px;justify-items:start}
+.photo{width:clamp(150px,18vw,220px);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;border:5px solid var(--bg);box-shadow:0 0 0 2px var(--lad)}
+.hero aside{font-size:15px;color:var(--mute);border-left:3px solid var(--lad);padding-left:16px}
+.hero aside strong{display:block;color:var(--ink);font-family:"Source Serif 4",Georgia,serif;font-size:22px;line-height:1.2;margin-bottom:6px}
+.art{margin-top:clamp(20px,3vw,36px);overflow-x:auto;margin-inline:calc(-1*max(5vw,16px))}
+.hero-art{display:block;width:100%;min-width:780px;height:auto}
+.swipe{display:none;font-size:14px;color:var(--mute);margin:10px 0 0}
+@media(max-width:780px){.swipe{display:block}}
+.hero-art .pn{font:600 15px Inter,sans-serif;fill:var(--ink)}
+.hero-art .pe{font:500 13px Inter,sans-serif;fill:var(--mute)}
+.hero-art .rg{font:600 19px Inter,sans-serif}
+.hero-art .jkt{fill:var(--jk)}.hero-art .lt{fill:#ffb27a}
+@media(max-width:820px){.hero .top{grid-template-columns:1fr}.side{display:contents}.photo{order:-1;width:140px}}
+</style>
+<header class="band hero" id="top"><div class="wrap">
+  <div class="top">
+    <div>
+      <h1>Noorjahan Siddiqui</h1>
+      <p class="role">Statistician · climate extremes, spatial statistics and forecasting</p>
+      <p class="bio">I build and test statistical and machine learning models for weather and climate data in the western Himalaya, from 75-year records of temperature and rainfall extremes to daily forecasts at places with no training data. M.Sc. in Statistics and Data Analytics, Lovely Professional University.</p>
+      <div class="acts">
+        <a class="btn solid" href="mailto:rihansiddiqui911@gmail.com">Email me</a>
+        <a class="btn" id="cvbtn" href="Noorjahan_Siddiqui_CV.pdf">Download CV</a>
+        <a class="btn" href="https://scholar.google.com/citations?user=3WJhhYAAAAAJ">Google Scholar</a>
+      </div>
+      <div class="links">
+        <a href="https://www.linkedin.com/in/noorjahan-siddiqu-30i30/">Linkedin</a>
+        <a href="https://github.com/Noorjahan3025">GitHub</a>
+        <a href="https://orcid.org/0009-0009-8252-0053">ORCID</a>
+        <a href="https://medium.com/@rihansiddiqui911">Medium</a>
+        <a href="http://www.researchgate.net/profile/Noorjahan-Siddiqui?ev=prf_overview">Researchgate</a>
+        <a href="https://zenodo.org/records/23357812">Zenodo</a>
+      </div>
+    </div>
+    <div class="side">
+      <img class="photo" src="img/photo.jpg" alt="Noorjahan Siddiqui" width="560" height="560">
+      <aside><strong>Climatic regime, not elevation, sets how the hottest days respond to warming.</strong>Across 14 sites and 75 years, annual maximum temperatures fall in the monsoon-fed Jammu &amp; Kashmir regime and rise in arid, trans-Himalayan Ladakh, even where the two sit at the same height.</aside>
+    </div>
+  </div>
+  <p class="swipe">Swipe the picture sideways to see the Ladakh sites.</p>
+  <div class="art"><svg class="hero-art" viewBox="0 0 1200 520" role="img" aria-label="Elevation profile of the 14 study sites from Jammu (293 m) to Hanle (4,470 m), coloured by climate regime">
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient><linearGradient id="fr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ridge3a)"/><stop offset="1" stop-color="var(--ridge3b)"/></linearGradient></defs>
+<rect width="1200" height="520" fill="url(#sky)"/>
+<path d="M0.0,255.7 L54.5,234.9 L109.1,253.0 L163.6,228.3 L218.2,251.9 L272.7,173.6 L327.3,209.6 L381.8,216.6 L436.4,204.3 L490.9,153.8 L545.5,219.8 L600.0,153.5 L654.5,194.0 L709.1,134.8 L763.6,165.4 L818.2,89.9 L872.7,144.7 L927.3,123.5 L981.8,118.3 L1036.4,92.2 L1090.9,102.9 L1145.5,18.3 L1200.0,84.1 L1200,520 L0,520 Z" fill="var(--ridge1)"/>
+<path d="M690.0,155.5 L709.1,134.8 L728.2,145.5 L718.6,163.5 L705.1,148.8 L699.5,161.5 Z" fill="var(--snow)"/>
+<path d="M799.1,116.3 L818.2,89.9 L837.3,109.1 L827.7,124.3 L814.2,103.9 L808.6,122.3 Z" fill="var(--snow)"/>
+<path d="M1017.3,101.3 L1036.4,92.2 L1055.5,95.9 L1045.9,109.3 L1032.4,106.2 L1026.8,107.3 Z" fill="var(--snow)"/>
+<path d="M1126.4,47.9 L1145.5,18.3 L1164.5,41.3 L1155.0,55.9 L1141.5,32.3 L1135.9,53.9 Z" fill="var(--snow)"/>
+<path d="M0.0,338.0 L42.9,313.8 L85.7,335.9 L128.6,318.2 L171.4,322.1 L214.3,305.0 L257.1,278.2 L300.0,258.2 L342.9,307.1 L385.7,259.7 L428.6,292.5 L471.4,206.2 L514.3,260.2 L557.1,203.3 L600.0,250.5 L642.9,215.0 L685.7,213.3 L728.6,174.5 L771.4,211.9 L814.3,214.1 L857.1,220.1 L900.0,143.0 L942.9,207.8 L985.7,127.6 L1028.6,185.9 L1071.4,112.7 L1114.3,144.2 L1157.1,155.3 L1200.0,139.4 L1200,520 L0,520 Z" fill="var(--ridge2)"/>
+<path d="M0.0,502.0 L70.0,466.4 L105.6,493.5 L151.5,431.2 L187.7,467.4 L233.1,420.6 L266.9,453.6 L314.6,360.9 L347.3,380.5 L396.2,358.7 L429.5,377.8 L477.7,356.6 L513.7,376.6 L559.2,274.7 L589.4,304.6 L640.8,274.0 L675.8,295.5 L722.3,271.7 L751.5,307.2 L803.8,239.6 L837.4,273.8 L885.4,228.3 L921.8,273.7 L966.9,221.3 L1001.4,263.4 L1048.5,201.8 L1084.3,223.8 L1130.0,130.0 L1200.0,170.0 L1200,520 L0,520 Z" fill="url(#fr)"/>
+<path d="M0.0,502.0 L70.0,466.4 L105.6,493.5 L151.5,431.2 L187.7,467.4 L233.1,420.6 L266.9,453.6 L314.6,360.9 L347.3,380.5 L396.2,358.7 L429.5,377.8 L477.7,356.6 L513.7,376.6 L559.2,274.7 L589.4,304.6 L640.8,274.0 L675.8,295.5 L722.3,271.7 L751.5,307.2 L803.8,239.6 L837.4,273.8 L885.4,228.3 L921.8,273.7 L966.9,221.3 L1001.4,263.4 L1048.5,201.8 L1084.3,223.8 L1130.0,130.0 L1200.0,170.0" fill="none" stroke="var(--edge)" stroke-width="2"/>
+<line x1="70.0" y1="466.4" x2="70.0" y2="440.4" stroke="var(--jk)" stroke-width="2"/>
+<circle cx="70.0" cy="466.4" r="7" fill="var(--jk)" stroke="var(--pinring)" stroke-width="2.5"/>
+<text x="70.0" y="418.4" class="pn" text-anchor="middle">Jammu</text><text x="70.0" y="432.4" class="pe" text-anchor="middle">293 m</text>
+<line x1="151.5" y1="431.2" x2="151.5" y2="405.2" stroke="var(--jk)" stroke-width="2"/>
+<circle cx="151.5" cy="431.2" r="7" fill="var(--jk)" stroke="var(--pinring)" stroke-width="2.5"/>
+<line x1="151.5" y1="405.2" x2="151.5" y2="381.2" stroke="var(--jk)" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="151.5" y="359.2" class="pn" text-anchor="middle">Udhampur</text><text x="151.5" y="373.2" class="pe" text-anchor="middle">730 m</text>
+<line x1="233.1" y1="420.6" x2="233.1" y2="394.6" stroke="var(--jk)" stroke-width="2"/>
+<circle cx="233.1" cy="420.6" r="7" fill="var(--jk)" stroke="var(--pinring)" stroke-width="2.5"/>
+<text x="233.1" y="372.6" class="pn" text-anchor="middle">Katra</text><text x="233.1" y="386.6" class="pe" text-anchor="middle">862 m</text>
+<line x1="314.6" y1="360.9" x2="314.6" y2="334.9" stroke="var(--jk)" stroke-width="2"/>
+<circle cx="314.6" cy="360.9" r="7" fill="var(--jk)" stroke="var(--pinring)" stroke-width="2.5"/>
+<line x1="314.6" y1="334.9" x2="314.6" y2="310.9" stroke="var(--jk)" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="314.6" y="288.9" class="pn" text-anchor="middle">Anantnag</text><text x="314.6" y="302.9" class="pe" text-anchor="middle">1,603 m</text>
+<line x1="396.2" y1="358.7" x2="396.2" y2="332.7" stroke="var(--jk)" stroke-width="2"/>
+<circle cx="396.2" cy="358.7" r="7" fill="var(--jk)" stroke="var(--pinring)" stroke-width="2.5"/>
+<text x="396.2" y="310.7" class="pn" text-anchor="middle">Banihal</text><text x="396.2" y="324.7" class="pe" text-anchor="middle">1,630 m</text>
+<line x1="477.7" y1="356.6" x2="477.7" y2="330.6" stroke="var(--jk)" stroke-width="2"/>
+<circle cx="477.7" cy="356.6" r="7" fill="var(--jk)" stroke="var(--pinring)" stroke-width="2.5"/>
+<line x1="477.7" y1="330.6" x2="477.7" y2="306.6" stroke="var(--jk)" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="477.7" y="284.6" class="pn" text-anchor="middle">Srinagar</text><text x="477.7" y="298.6" class="pe" text-anchor="middle">1,656 m</text>
+<line x1="559.2" y1="274.7" x2="559.2" y2="248.7" stroke="var(--lad)" stroke-width="2"/>
+<circle cx="559.2" cy="274.7" r="7" fill="var(--lad)" stroke="var(--pinring)" stroke-width="2.5"/>
+<text x="559.2" y="226.7" class="pn" text-anchor="middle">Kargil</text><text x="559.2" y="240.7" class="pe" text-anchor="middle">2,673 m</text>
+<line x1="640.8" y1="274.0" x2="640.8" y2="248.0" stroke="var(--jk)" stroke-width="2"/>
+<circle cx="640.8" cy="274.0" r="7" fill="var(--jk)" stroke="var(--pinring)" stroke-width="2.5"/>
+<line x1="640.8" y1="248.0" x2="640.8" y2="224.0" stroke="var(--jk)" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="640.8" y="202.0" class="pn" text-anchor="middle">Sonamarg</text><text x="640.8" y="216.0" class="pe" text-anchor="middle">2,682 m</text>
+<line x1="722.3" y1="271.7" x2="722.3" y2="245.7" stroke="var(--jk)" stroke-width="2"/>
+<circle cx="722.3" cy="271.7" r="7" fill="var(--jk)" stroke="var(--pinring)" stroke-width="2.5"/>
+<text x="722.3" y="223.7" class="pn" text-anchor="middle">Gulmarg</text><text x="722.3" y="237.7" class="pe" text-anchor="middle">2,711 m</text>
+<line x1="803.8" y1="239.6" x2="803.8" y2="213.6" stroke="var(--lad)" stroke-width="2"/>
+<circle cx="803.8" cy="239.6" r="7" fill="var(--lad)" stroke="var(--pinring)" stroke-width="2.5"/>
+<line x1="803.8" y1="213.6" x2="803.8" y2="189.6" stroke="var(--lad)" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="803.8" y="167.6" class="pn" text-anchor="middle">Drass</text><text x="803.8" y="181.6" class="pe" text-anchor="middle">3,109 m</text>
+<line x1="885.4" y1="228.3" x2="885.4" y2="202.3" stroke="var(--lad)" stroke-width="2"/>
+<circle cx="885.4" cy="228.3" r="7" fill="var(--lad)" stroke="var(--pinring)" stroke-width="2.5"/>
+<text x="885.4" y="180.3" class="pn" text-anchor="middle">Leh</text><text x="885.4" y="194.3" class="pe" text-anchor="middle">3,249 m</text>
+<line x1="966.9" y1="221.3" x2="966.9" y2="195.3" stroke="var(--lad)" stroke-width="2"/>
+<circle cx="966.9" cy="221.3" r="7" fill="var(--lad)" stroke="var(--pinring)" stroke-width="2.5"/>
+<line x1="966.9" y1="195.3" x2="966.9" y2="171.3" stroke="var(--lad)" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="966.9" y="149.3" class="pn" text-anchor="middle">Nubra</text><text x="966.9" y="163.3" class="pe" text-anchor="middle">3,336 m</text>
+<line x1="1048.5" y1="201.8" x2="1048.5" y2="175.8" stroke="var(--lad)" stroke-width="2"/>
+<circle cx="1048.5" cy="201.8" r="7" fill="var(--lad)" stroke="var(--pinring)" stroke-width="2.5"/>
+<text x="1048.5" y="153.8" class="pn" text-anchor="middle">Padum</text><text x="1048.5" y="167.8" class="pe" text-anchor="middle">3,579 m</text>
+<line x1="1130.0" y1="130.0" x2="1130.0" y2="104.0" stroke="var(--lad)" stroke-width="2"/>
+<circle cx="1130.0" cy="130.0" r="7" fill="var(--lad)" stroke="var(--pinring)" stroke-width="2.5"/>
+<line x1="1130.0" y1="104.0" x2="1130.0" y2="80.0" stroke="var(--lad)" stroke-width="1" stroke-dasharray="2 3"/>
+<text x="1130.0" y="58.0" class="pn" text-anchor="middle">Hanle</text><text x="1130.0" y="72.0" class="pe" text-anchor="middle">4,470 m</text>
+<text x="70" y="70" class="rg jkt">Jammu &amp; Kashmir: hottest days cooling,</text><text x="70" y="96" class="rg jkt">−0.75 °C per °C of global warming</text>
+<text x="1160" y="462" class="rg lt" text-anchor="end">Ladakh: hottest days warming,</text><text x="1160" y="486" class="rg lt" text-anchor="end">+1.29 °C per °C of global warming</text>
+</svg></div>
+</div></header>
+
+<style>
+.stats{background:var(--deep);color:#eef4f6}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.stats .n{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(34px,4vw,48px);line-height:1;color:#ffb27a}
+.stats p{margin:8px 0 0;font-size:15px;color:#c9d6dc}
+@media(max-width:760px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band stats" aria-label="Research output"><div class="wrap">
+  <div><div class="n">2</div><p>Journal papers under review as corresponding author, in Q1 and Q2 climate journals</p></div>
+  <div><div class="n">10</div><p>Book chapters with IGI Global, 4 of them Scopus-indexed</p></div>
+  <div><div class="n">1</div><p>IEEE Xplore conference paper (IDICAIHEI 2026)</p></div>
+  <div><div class="n">75 yrs</div><p>Of daily data, 1951 to 2025, modelled for temperature and rainfall extremes</p></div>
+</div></section>
+
+<style>
+.proj{border-top:1px solid var(--line);padding-top:clamp(28px,4vw,48px);margin-top:clamp(28px,4vw,48px)}
+.proj:first-of-type{border:0;margin-top:0;padding-top:0}
+.chip{display:inline-block;font-size:14px;font-weight:600;padding:4px 10px;border-radius:999px;margin-bottom:12px}
+.chip.q1{background:color-mix(in srgb,var(--lad) 16%,transparent);color:var(--lad)}
+.chip.q2{background:color-mix(in srgb,var(--jk) 16%,transparent);color:var(--jk)}
+.proj h3{font-size:clamp(24px,3vw,34px);max-width:30ch;margin-bottom:10px}
+.authors{font-size:15px;color:var(--mute);margin:0 0 18px}
+.pgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.pgrid p{margin:0 0 14px}
+.pgrid ul{margin:0;padding-left:20px}.pgrid li{margin-bottom:8px}
+.keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:4px 0 20px}
+.keys div{background:var(--soft);border-radius:10px;padding:14px}
+.keys b{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:clamp(24px,3vw,32px);line-height:1.05}
+.keys span{font-size:14px;color:var(--mute);display:block;margin-top:4px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px}
+.tags span{font-size:14px;border:1px solid var(--line);border-radius:6px;padding:3px 9px}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+.figs .wide{grid-column:1/-1}
+.fig{margin:0;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.fig button{all:unset;cursor:zoom-in;display:block;width:100%}
+.fig button:focus-visible{outline:3px solid var(--lad)}
+.fig img{width:100%;height:auto;background:#fff}
+.fig figcaption{background:var(--bg);color:var(--ink);font-size:14.5px;line-height:1.5;padding:12px 14px;border-top:1px solid var(--line)}
+.fig figcaption b{font-weight:600}
+@media(max-width:820px){.pgrid,.figs{grid-template-columns:1fr}.keys{grid-template-columns:1fr 1fr 1fr}}
+@media(max-width:480px){.keys{grid-template-columns:1fr}}
+</style>
+<section class="band" id="research"><div class="wrap">
+  <h2>Research</h2>
+  <p class="lead">Two studies on the western Himalaya, where weather stations are few and elevation runs from 300 m to 4,500 m. Both papers are under review; summaries and figures are shown here, the full texts will follow on publication.</p>
+
+  <article class="proj">
+    <span class="chip q1">International Journal of Climatology · Wiley · Q1 · in revision</span>
+    <h3>Climatic regime, not elevation, controls how summer temperature extremes respond to global warming in Jammu &amp; Kashmir and Ladakh (1951–2025)</h3>
+    <p class="authors">Kumar, M., <b>Siddiqui, N.*</b>, Khanday, M.A., Bisht, M.S., &amp; Singh, G. · *corresponding author</p>
+    <div class="pgrid">
+      <div>
+        <p>A common idea is that mountains warm faster the higher you go. I tested whether that holds for the hottest day of each year at 14 sites from Jammu (293 m) to Hanle (4,470 m), using 75 years of daily ERA5-Land temperature and IMD gridded rainfall.</p>
+        <p>To do this I developed <b>RE-NSGEV</b>, a regional non-stationary extreme value model. It ties the change in annual maxima to global mean temperature and lets that change depend on elevation, climate regime or both. The data choose climate regime: the monsoon-fed Jammu &amp; Kashmir sites and the arid Ladakh sites move in opposite directions, at matching heights.</p>
+      </div>
+      <div>
+        <div class="keys">
+          <div><b style="color:var(--jk)">−0.75 °C</b><span>Change in hottest-day temperature per °C of global warming, Jammu &amp; Kashmir (95% CI −1.35 to −0.19)</span></div>
+          <div><b style="color:var(--lad)">+1.29 °C</b><span>The same change in Ladakh</span></div>
+          <div><b>16.1%</b><span>Better upper-tail forecast score, 2011–2025, than site-level stationary GEV</span></div>
+        </div>
+        <ul>
+          <li>Composite-likelihood model selection (CLAIC) and 1,000-sample year-block bootstrap intervals; return levels at 1.5 °C and 2 °C of warming.</li>
+          <li>Robustness: leave-one-site-out, modified Mann–Kendall with FDR control, Pettitt breakpoints, permutation tests and an independent dataset.</li>
+          <li>Compound hot–dry days, about 2.1 times more frequent than chance at Jammu and Udhampur, and dynamic thresholds with quantile gradient boosting.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="figs">
+      <figure class="fig"><button type="button" aria-label="Enlarge figure"><img src="img/ext_headline.webp" alt="Scatter of change in annual-maximum temperature per degree of global warming against elevation, split into two regimes" loading="lazy" width="1800" height="1071"></button><figcaption><b>The main result.</b> Change in annual-maximum Tmax per °C of global warming against site elevation. Blue: Jammu &amp; Kashmir regime; orange: Ladakh. Bands are the RE-NSGEV regime estimates, circles the site-only estimates (±95%).</figcaption></figure>
+      <figure class="fig"><button type="button" aria-label="Enlarge figure"><img src="img/ext_stations.webp" alt="Annual maximum temperature series at Jammu, Srinagar and Leh with fitted 50-year return levels" loading="lazy" width="1800" height="695"></button><figcaption><b>Three sites, 1951–2025.</b> Annual maximum Tmax at Jammu, Srinagar and Leh with the moving RE-NSGEV 50-year level (band) against the stationary level (dashed).</figcaption></figure>
+    </div>
+    <div class="tags"><span>Extreme value theory</span><span>Non-stationary GEV</span><span>GPD</span><span>Bootstrap</span><span>Composite likelihood</span><span>Mann–Kendall</span><span>Gradient boosting</span><span>Python</span><span>ERA5-Land</span><span>IMD</span></div>
+  </article>
+
+  <article class="proj">
+    <span class="chip q2">Theoretical and Applied Climatology · Springer Nature · Q2 · under review</span>
+    <h3>Static geographic inputs reduce the spatial transferability of deep-learning temperature forecasts in the data-sparse western Himalaya</h3>
+    <p class="authors"><b>Siddiqui, N.*</b>, Khanday, M.A., Mishra, A., Kumar, M., &amp; Majeed, J. · *corresponding author</p>
+    <div class="pgrid">
+      <div>
+        <p>Forecast models are often given elevation, latitude and slope so they can work at new places. I asked whether this helps when a model must forecast daily maximum temperature at a location it never saw, across 24 points in Jammu, Kashmir and Ladakh.</p>
+        <p>I built a 26-year daily dataset (about 228,000 location-days) from ERA5-Land, NASA POWER, NOAA station records and SRTM terrain, and compared Ridge, XGBoost, LSTM, Transformer and an attention network. At familiar points the models are close. At unseen points the geographic inputs act as a shortcut that breaks down, worst at the highest and most isolated sites.</p>
+      </div>
+      <div>
+        <div class="keys">
+          <div><b>1.55 °C</b><span>1-day forecast RMSE, 36% below persistence</span></div>
+          <div><b style="color:var(--jk)">22 of 24</b><span>Unseen locations forecast better once geographic inputs were removed</span></div>
+          <div><b>1.75 → 1.60 °C</b><span>Mean RMSE at unseen locations (Wilcoxon p &lt; 0.001)</span></div>
+        </div>
+        <ul>
+          <li>Reanalysis checked against 5 NOAA stations: ERA5-Land runs cold in 11–12 of 12 months at every station.</li>
+          <li>Leave-one-location-out (24 folds) and leave-region-out cross-validation; Holm-corrected Diebold–Mariano tests over 5 seeds.</li>
+          <li>Attention weights compared with integrated gradients and permutation importance to see what the network relies on.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="figs">
+      <figure class="fig"><button type="button" aria-label="Enlarge figure"><img src="img/tmax_loso.webp" alt="Map and charts showing extra forecast error from geographic inputs at unseen points" loading="lazy" width="1138" height="780"></button><figcaption><b>The main result.</b> (a) Extra error caused by geographic inputs at each unseen point, largest at Drass and Leh. (b) RMSE at unseen points against elevation. (c) Paired Wilcoxon comparisons. (d) The generalisation gap above and below 3,000 m.</figcaption></figure>
+      <figure class="fig"><button type="button" aria-label="Enlarge figure"><img src="img/tmax_map.webp" alt="Relief map of the 24 study points by region" loading="lazy" width="1156" height="742"></button><figcaption><b>Study area.</b> The 24 points across the Jammu plains and Pir Panjal, the Kashmir valley and Chenab, and Ladakh, with the NOAA stations used for checks.</figcaption></figure>
+    </div>
+    <div class="tags"><span>Spatial cross-validation</span><span>LSTM</span><span>Transformer</span><span>Attention</span><span>XGBoost</span><span>Diebold–Mariano</span><span>Integrated gradients</span><span>PyTorch</span><span>NASA POWER</span><span>NOAA GSOD</span></div>
+  </article>
+
+  <article class="proj">
+    <h3>Now: how memory in AI agents is evaluated</h3>
+    <p style="max-width:68ch;margin:0">At STSARC (Senior AI Research Scientist, since November 2026, supervised by Ghanshyam Chaudhari) I am writing a paper on how the memory of AI agents is evaluated and tested, built on a systematic literature review and a comparison of existing benchmarks.</p>
+  </article>
+</div></section>
+
+<style>
+.pubs{background:var(--soft)}
+.pubs h3{font-size:22px;margin:30px 0 12px}
+.pubs ol{margin:0;padding-left:26px;max-width:110ch}
+.pubs li{margin-bottom:14px;padding-left:4px}
+.pubs li small{display:block;color:var(--mute);font-size:14.5px;margin-top:2px}
+.tag{font-size:13px;font-weight:600;white-space:nowrap;color:var(--lad)}
+</style>
+<section class="band pubs" id="publications"><div class="wrap">
+  <h2>Publications</h2>
+  <p class="lead">My name is in bold; * marks the corresponding author.</p>
+  <h3>Journal articles under review</h3>
+  <ol>
+    <li>Kumar, M., <b>Siddiqui, N.*</b>, Khanday, M.A., Bisht, M.S., &amp; Singh, G. (2026). Climatic regime, not elevation, controls how summer temperature extremes respond to global warming in Jammu &amp; Kashmir and Ladakh, western Himalaya (1951–2025). <i>International Journal of Climatology</i> (Wiley). <span class="tag">In revision</span></li>
+    <li><b>Siddiqui, N.*</b>, Khanday, M.A., Mishra, A., Kumar, M., &amp; Majeed, J. (2026). Static geographic inputs reduce the spatial transferability of deep-learning temperature forecasts in the data-sparse western Himalaya. <i>Theoretical and Applied Climatology</i> (Springer Nature). <span class="tag">Under review</span></li>
+  </ol>
+  <h3>Conference papers</h3>
+  <ol>
+    <li>Khanday, M.A., <b>Siddiqui, N.</b>, &amp; Mishra, A. (2026). Educational Data Analytics &amp; Insights using Artificial Intelligence: A Predictive Framework for Student Assessment and Evaluation. <i>4th DMIHER International Conference on Artificial Intelligence in Healthcare, Education and Industry (IDICAIHEI)</i>, IEEE. <a href="https://doi.org/10.1109/IDICAIHEI70421.2026.11820384">doi:10.1109/IDICAIHEI70421.2026.11820384</a> <span class="tag">IEEE Xplore</span></li>
+    <li><b>Siddiqui, N.</b>, &amp; Moinuddin. (2026). Evaluation of District-Level Wheat Yield Prediction Accuracy under Spatial and Temporal Shifts in India. <i>Abstract Book, 15th International Conference on Agriculture, Horticulture, Forestry (ICAHCFS-2026)</i>, p. 266. Just Agriculture Publications. <span class="tag">Oral presentation</span></li>
+  </ol>
+  <h3>Book chapters, IGI Global</h3>
+  <ol>
+    <li><b>Siddiqui, N.</b>, &amp; Khanday, M.A. (2026). AI and Machine Learning in Auditing Data Analytics. In <i>Intelligent Strategies for Audit Precision, Transparency, and Risk Forecasting</i>. <a href="https://doi.org/10.4018/979-8-3373-8277-7.ch003">doi:10.4018/979-8-3373-8277-7.ch003</a> <span class="tag">Scopus</span><small>Prediction, classification, clustering and anomaly detection for finding fraud and errors in audit data.</small></li>
+    <li><b>Siddiqui, N.</b>, &amp; Khanday, M.A. (2026). Governance of Digital Data in Welfare. In <i>Digital Transformation in Welfare Systems</i>. <a href="https://doi.org/10.4018/979-8-3373-8423-8.ch004">doi:10.4018/979-8-3373-8423-8.ch004</a> <span class="tag">Scopus</span><small>Transparency, accountability, bias and privacy in data-driven welfare systems.</small></li>
+    <li>Khanday, M.A., &amp; <b>Siddiqui, N.</b> (2026). Artificial Intelligence in Ocean Management. In <i>Smart Technologies for Ocean Conservation</i>. <a href="https://doi.org/10.4018/979-8-3373-5881-9.ch004">doi:10.4018/979-8-3373-5881-9.ch004</a> <span class="tag">Scopus</span><small>AI for pollution monitoring, coral reef restoration, fisheries stock assessment and coastal protection.</small></li>
+    <li><b>Siddiqui, N.</b>, Khanday, M.A., &amp; Mishra, A. (2026). Healthcare Accessibility and Resource Planning. In <i>Geographic Information Systems for Medical Data Analysis</i>. <a href="https://doi.org/10.4018/979-8-3373-7769-8.ch006">doi:10.4018/979-8-3373-7769-8.ch006</a> <span class="tag">Scopus</span><small>GIS network analysis and location-allocation modelling to measure access to care and site new facilities.</small></li>
+    <li><b>Siddiqui, N.</b>, &amp; Khanday, M.A. (2026). Statistical and Predictive Modeling with GIS. In <i>Geographic Information Systems for Medical Data Analysis</i>. <a href="https://doi.org/10.4018/979-8-3373-7769-8.ch011">doi:10.4018/979-8-3373-7769-8.ch011</a><small>Spatial regression, Kriging and Bayesian methods with machine learning for health-related spatial patterns.</small></li>
+    <li><b>Siddiqui, N.</b> (2026). Modeling Patient Care Pathways as Markov Chains: A Tutorial Using the MIMIC-III Clinical Database. In <i>Stochastic Processes for Adaptive Systems</i>. <a href="https://doi.org/10.4018/979-8-3373-9705-4.ch005">doi:10.4018/979-8-3373-9705-4.ch005</a><small>A Markov chain of care stages with estimated transition probabilities; a reproducible tutorial.</small></li>
+    <li><b>Siddiqui, N.</b> (2026). Modeling Patient Flow with Queueing Theory and Poisson Processes: A Tutorial Using the MIMIC-III Clinical Database. In <i>Stochastic Processes for Adaptive Systems</i>. <a href="https://doi.org/10.4018/979-8-3373-9705-4.ch006">doi:10.4018/979-8-3373-9705-4.ch006</a><small>Arrival and service-rate modelling of emergency department flow to find bottlenecks and plan staffing.</small></li>
+    <li><b>Siddiqui, N.</b> (2026). Education, Learning, and Knowledge Production in Post-Digital Culture. In <i>From Hybrid Identity to Post-Digital Culture in the Age of Human–Machine Intelligence</i>. <a href="https://doi.org/10.4018/979-8-3373-9539-5.ch013">doi:10.4018/979-8-3373-9539-5.ch013</a><small>Predictive modelling, clustering and visualisation of student learning patterns on digital platforms.</small></li>
+    <li><b>Siddiqui, N.</b>, &amp; Khanday, M.A. (2026). Academic Integrity in the Age of Generative AI (e.g., ChatGPT, Copilot, Gemini). In <i>Ethics of AI-Powered Automation in Education</i>. <span class="tag">In press</span></li>
+    <li><b>Siddiqui, N.</b>, &amp; Khanday, M.A. (2026). Data Ethics and Privacy in Learning Analytics. In <i>Ethics of AI-Powered Automation in Education</i>. <span class="tag">In press</span></li>
+  </ol>
+</div></section>
+
+<style>
+.tl{display:grid;gap:0;max-width:980px}
+.tl div{display:grid;grid-template-columns:180px minmax(0,1fr);gap:20px;padding:18px 0;border-top:1px solid var(--line)}
+.tl time{font-size:15px;color:var(--mute);padding-top:3px}
+.tl h3{font-family:Inter,system-ui,sans-serif;font-size:18px;font-weight:600;line-height:1.3}
+.tl h3 span{font-weight:400;color:var(--mute)}
+.tl p{margin:6px 0 0}
+@media(max-width:600px){.tl div{grid-template-columns:1fr;gap:4px}}
+</style>
+<section class="band" id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="tl">
+    <div><time>Nov 2026 – present</time><section><h3>Senior AI Research Scientist <span>· STSARC</span></h3><p>Research on how memory in AI agents is evaluated and tested; systematic literature review and comparison of benchmarks. Supervisor: Ghanshyam Chaudhari.</p></section></div>
+    <div><time>Jun 2026 – present</time><section><h3>Freelance Research &amp; Data Analyst <span>· Independent, remote</span></h3><p>Statistical analysis, data cleaning and visualisation in Python, R and Excel for academic and industry clients in healthcare analytics, AI ethics and GIS; support with literature reviews and manuscripts.</p></section></div>
+    <div><time>Oct 2024 – Jul 2025</time><section><h3>Digital Marketer <span>· IITS (Indian IT Solutions), Dehradun</span></h3><p>Analysed keyword research and website traffic data to guide content strategy and track content KPIs.</p></section></div>
+    <div><time>Dec 2024 – Jan 2025</time><section><h3>Data Analyst Intern <span>· IIT TIDES, Roorkee</span></h3><p>Final-year M.Sc. internship: built Excel dashboards and turned statistical results into visual summaries for non-technical stakeholders.</p></section></div>
+    <div><time>Jun 2024 – Jul 2024</time><section><h3>Data Science Intern <span>· Udayat E-School Pvt. Ltd.</span></h3><p>Exploratory data analysis in Python and charts to track user trends and platform metrics.</p></section></div>
+  </div>
+</div></section>
+
+<style>
+.skills{background:var(--deep);color:#eef4f6}
+.skills h2{color:#fff}
+.sg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 32px}
+.sg h3{font-family:Inter,system-ui,sans-serif;font-size:16px;font-weight:600;color:#ffb27a;margin-bottom:10px}
+.sg ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.sg li{font-size:14.5px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:4px 10px}
+@media(max-width:900px){.sg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.sg{grid-template-columns:1fr}}
+</style>
+<section class="band skills" id="skills"><div class="wrap">
+  <h2>Skills</h2>
+  <div class="sg" id="sg"></div>
+</div></section>
+
+<style>
+.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:1000px}
+.edu div{border:1px solid var(--line);border-radius:10px;padding:20px}
+.edu h3{font-size:22px;margin-bottom:6px}
+.edu p{margin:0;color:var(--mute)}
+.edu b{display:block;margin-top:12px;font-size:28px;font-family:"Source Serif 4",Georgia,serif;color:var(--ink)}
+.cert{max-width:90ch;margin-top:24px}
+@media(max-width:700px){.edu{grid-template-columns:1fr}}
+</style>
+<section class="band" id="education"><div class="wrap">
+  <h2>Education</h2>
+  <div class="edu">
+    <div><h3>M.Sc. Statistics and Data Analytics</h3><p>Lovely Professional University, Phagwara, Punjab · 2023–2025</p><b>CGPA 7.94 / 10</b><p style="margin-top:10px">Coursework: probability theory, linear algebra, statistical inference I &amp; II, linear regression, design of experiments, multivariate analysis, stochastic processes, time series analysis, predictive analytics, big data analytics, R and Python programming, data visualisation.</p></div>
+    <div><h3>B.Sc. Physics, Chemistry, Mathematics</h3><p>Shri Guru Ram Rai University, Dehradun, Uttarakhand · 2020–2023</p><b>CGPA 7.98 / 10</b></div>
+  </div>
+  <p class="cert"><b>Certifications:</b> Elsevier Certified Peer Reviewer; Certified Peer Reviewer Course, Fundamentals of Peer Review, Research Data Management, Manuscript Preparation; Supervised Machine Learning, Experimental Design Basics, R Programming, Big Data, Excel Fundamentals (Coursera); Statistical Analysis of Data (SGRR University).</p>
+</div></section>
+
+<style>
+footer{background:var(--deep);color:#eef4f6;border-top:1px solid rgba(255,255,255,.12)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:start}
+footer h2{color:#fff}
+footer p{margin:0 0 10px;color:#c9d6dc;max-width:56ch}
+footer .mail{font-size:clamp(20px,2.6vw,28px);color:#fff;font-weight:600;word-break:break-all}
+footer .links a{color:#eef4f6}
+footer small{display:block;margin-top:28px;color:#9fb1b9;font-size:14px}
+@media(max-width:760px){footer .wrap{grid-template-columns:1fr}}
+</style>
+<footer class="band" id="contact"><div class="wrap">
+  <div>
+    <h2>Contact</h2>
+    <p>Open to PhD positions and research roles in climate statistics, extreme events and spatial data science.</p>
+    <a class="mail" href="mailto:rihansiddiqui911@gmail.com">rihansiddiqui911@gmail.com</a>
+    <p style="margin-top:10px">+91-7017219328</p>
+  </div>
+  <div>
+    <div class="links">
+      <a href="https://scholar.google.com/citations?user=3WJhhYAAAAAJ">Google Scholar</a>
+      <a href="https://orcid.org/0009-0009-8252-0053">ORCID</a>
+      <a href="http://www.researchgate.net/profile/Noorjahan-Siddiqui?ev=prf_overview">Researchgate</a>
+      <a href="https://www.linkedin.com/in/noorjahan-siddiqu-30i30/">Linkedin</a>
+      <a href="https://github.com/Noorjahan3025">GitHub</a>
+      <a href="https://medium.com/@rihansiddiqui911">Medium</a>
+      <a href="https://zenodo.org/records/23357812">Zenodo</a>
+    </div>
+    <small>© 2026 Noorjahan Siddiqui</small>
+  </div>
+</div></footer>
+
+<style>
+dialog{border:0;padding:0;max-width:min(1400px,96vw);width:100%;background:var(--bg);color:var(--ink);border-radius:10px}
+dialog::backdrop{background:rgba(5,12,16,.8)}
+dialog img{width:100%;height:auto;background:#fff}
+dialog p{margin:0;padding:12px 16px;font-size:15px}
+dialog button{position:absolute;top:8px;right:8px;min-width:44px;min-height:44px;border-radius:8px;border:0;background:var(--ink);color:var(--bg);font-size:22px;cursor:pointer}
+</style>
+<dialog id="lb" aria-label="Enlarged figure"><button type="button" id="lbx" aria-label="Close">×</button><img id="lbi" alt=""><p id="lbc"></p></dialog>
+
+<script>
+{
+  const skills=[
+    ['Statistics',['Extreme value theory (GEV, GPD)','Non-stationary models','Time series forecasting','Bootstrap','Bayesian methods','Hypothesis testing','Regression','Design of experiments','Stochastic processes','Markov chains','Queueing theory']],
+    ['Spatial and climate data',['Spatial cross-validation','Spatial regression','Kriging','Google Earth Engine','QGIS','ERA5-Land','NASA POWER','NOAA GSOD','IMD gridded data']],
+    ['Machine and deep learning',['Ridge','Random forest','XGBoost','SVM','Clustering','Anomaly detection','LSTM','Transformers','Attention models','Integrated gradients','Permutation importance']],
+    ['Programming',['Python','R','SQL']],
+    ['Libraries',['Pandas','NumPy','SciPy','Statsmodels','scikit-learn','PyTorch','XGBoost']],
+    ['Tools and research',['Microsoft Excel','Google Colab','Zotero','Peer review (Elsevier certified)','Academic writing','Systematic literature review']],
+  ];
+  const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+  document.getElementById('sg').innerHTML=skills.map(([h,l])=>`<div><h3>${esc(h)}</h3><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+
+  const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbc=document.getElementById('lbc');
+  document.querySelectorAll('.fig button').forEach(b=>b.addEventListener('click',()=>{
+    const img=b.querySelector('img'),cap=b.parentElement.querySelector('figcaption');
+    lbi.src=img.src;lbi.alt=img.alt;lbc.textContent=cap?cap.textContent:'';
+    if(lb.showModal)lb.showModal();
+  }));
+  document.getElementById('lbx').addEventListener('click',()=>lb.close());
+  lb.addEventListener('click',e=>{if(e.target===lb)lb.close();});
+
+  const cv=document.getElementById('cvbtn');
+  fetch(cv.getAttribute('href'),{method:'HEAD'}).then(r=>{if(!r.ok)cv.remove();}).catch(()=>cv.remove());
+}
+</script>
+</body>
+</html>
