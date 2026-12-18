@@ -70,7 +70,8 @@ nav .scroll a:hover{background:var(--soft)}
       <p class="bio">I build and test statistical and machine learning models for weather and climate data in the western Himalaya, from 75-year records of temperature and rainfall extremes to daily forecasts at places with no training data. M.Sc. in Statistics and Data Analytics, Lovely Professional University.</p>
       <div class="acts">
         <a class="btn solid" href="mailto:rihansiddiqui911@gmail.com">Email me</a>
-        <a class="btn" id="cvbtn" href="Noorjahan_Siddiqui_CV.pdf">Download CV</a>
+        <a class="btn cvbtn" href="Noorjahan_Siddiqui_CV_Industry.pdf" download="Noorjahan_Siddiqui_CV_Industry.pdf">Download CV (Industry)</a>
+        <a class="btn cvbtn" href="Noorjahan_Siddiqui_CV_Research.pdf" download="Noorjahan_Siddiqui_CV_Research.pdf">Download CV (Research)</a>
         <a class="btn" href="https://scholar.google.com/citations?user=3WJhhYAAAAAJ">Google Scholar</a>
       </div>
       <div class="links">
@@ -414,8 +415,9 @@ dialog button{position:absolute;top:8px;right:8px;min-width:44px;min-height:44px
   document.getElementById('lbx').addEventListener('click',()=>lb.close());
   lb.addEventListener('click',e=>{if(e.target===lb)lb.close();});
 
-  const cv=document.getElementById('cvbtn');
-  fetch(cv.getAttribute('href'),{method:'HEAD'}).then(r=>{if(!r.ok)cv.remove();}).catch(()=>cv.remove());
+  document.querySelectorAll('.cvbtn').forEach(cv=>{
+    fetch(cv.getAttribute('href'),{method:'HEAD'}).then(r=>{if(!r.ok)cv.remove();}).catch(()=>cv.remove());
+  });
 }
 </script>
 </body>
